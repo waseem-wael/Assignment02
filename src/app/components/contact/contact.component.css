@@ -1,0 +1,30 @@
+.outLine-None {
+  outline: none;
+}
+.outLine-None:focus {
+  outline: none;
+}
+
+.input-box {
+  position: relative;
+}
+.input-box label {
+  position: absolute;
+  top: 50%;
+  left: 2%;
+  transition: 0.5s;
+  z-index: 3;
+}
+
+.input-box input {
+  position: relative;
+  z-index: 4;
+}
+
+.text1,
+.password-input,
+.email-input,
+.age-input {
+  top: -50% !important;
+  color: rgb(26, 188, 156);
+}

@@ -1,0 +1,53 @@
+<div>
+  <div class="py-4">
+    <h3 class="uppercase text-[#2C3E50] text-center text-4xl font-bold pt-3">contact section</h3>
+    <div class="container-liness text-center text-[#2C3E50]">
+      <i class="fa-solid fa-star"></i>
+    </div>
+  </div>
+  <div class="py-8">
+    <div class="mx-auto grid grid-cols-1 pb-5">
+      <div class="container px-3 pb-5 lg:w-1/2 mx-auto">
+        <div class="my-10 input-box w-full" id="input-box">
+          <label [class.text1]="focus1" for="" class="ps-2 label">userName:</label>
+          <input
+            (input)="handleInput($event, 1)"
+            placeholder="Usr Name"
+            type="text"
+            class="p-3 border-0 border-b-gray-200 border-b-2 rounded-b-md w-full focus:ring-0"
+          />
+        </div>
+        <div class="my-10 input-box">
+          <label [class.age-input]="focus2" for="" class="ps-2">userAge</label>
+          <input
+            (input)="handleInput($event, 2)"
+            placeholder="Usr Age"
+            type="text"
+            class="p-3 border-0 focus:ring-0 border-b-gray-200 border-b-2 rounded-b-md w-full"
+          />
+        </div>
+        <div class="my-10 input-box">
+          <label [class.email-input]="focus3" for="" class="ps-2">userEmail</label>
+          <input
+            (input)="handleInput($event, 3)"
+            placeholder="Usr Email"
+            type="text"
+            class="p-3 border-0 focus:ring-0 border-b-gray-200 border-b-2 rounded-b-md w-full"
+          />
+        </div>
+        <div class="my-10 input-box">
+          <label [class.password-input]="focus4" for="" class="ps-2">userPassword</label>
+          <input
+            (input)="handleInput($event, 4)"
+            placeholder="Usr Password"
+            type="password"
+            class="p-3 border-0 focus:ring-0 border-b-gray-200 border-b-2 rounded-b-md w-full"
+          />
+        </div>
+        <button class="rounded-[10px] cursor-pointer py-2 px-3 text-white bg-[#1ABC9C]">
+          Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

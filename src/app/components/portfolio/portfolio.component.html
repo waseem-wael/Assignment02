@@ -1,0 +1,74 @@
+<div>
+  <div class="py-4">
+    <h3 class="uppercase text-[#2C3E50] text-center text-4xl font-bold pt-3">
+      portfolio component
+    </h3>
+    <div class="container-liness text-center text-[#2C3E50]">
+      <i class="fa-solid fa-star"></i>
+    </div>
+  </div>
+
+  <div class="container pb-5 mx-auto">
+    <div class="pb-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 px-20">
+      <div class="my-card rounded-2xl overflow-hidden">
+        <div class="inner-card relative" (click)="showLayer('/images/poert1.png')">
+          <img src="/images/poert1.png" alt="" class="w-full" />
+          <div class="my-hover absolute flex justify-center items-center">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </div>
+      <div class="my-card rounded-2xl overflow-hidden">
+        <div class="inner-card relative" (click)="showLayer('/images/port2.png')">
+          <img src="\images\port2.png" alt="" class="w-full" />
+          <div class="my-hover absolute flex justify-center items-center">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </div>
+      <div class="my-card rounded-2xl overflow-hidden">
+        <div class="inner-card relative" (click)="showLayer('/images/port3.png')">
+          <img src="\images\port3.png" alt="" class="w-full" />
+          <div class="my-hover absolute flex justify-center items-center">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </div>
+      <div class="my-card rounded-2xl overflow-hidden">
+        <div class="inner-card relative" (click)="showLayer('/images/poert1.png')">
+          <img src="/images/poert1.png" alt="" class="w-full" />
+          <div class="my-hover absolute flex justify-center items-center">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </div>
+      <div class="my-card rounded-2xl overflow-hidden">
+        <div class="inner-card relative" (click)="showLayer('/images/port2.png')">
+          <img src="\images\port2.png" alt="" class="w-full" />
+          <div class="my-hover absolute flex justify-center items-center">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </div>
+      <div class="my-card rounded-2xl overflow-hidden">
+        <div class="inner-card relative" (click)="showLayer('/images/port3.png')">
+          <img src="\images\port3.png" alt="" class="w-full" />
+          <div class="my-hover absolute flex justify-center items-center">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div
+  class="light-container flex justify-center items-center fixed w-full h-full top-0 left-0 m-0 z-50"
+  [ngClass]="{ hidden: !isLightVisible }"
+  (click)="closeLayer()"
+>
+  <div class="box" (click)="$event.stopPropagation()">
+    <img [src]="selectedImage" alt="selected" class="rounded-2xl" />
+  </div>
+</div>

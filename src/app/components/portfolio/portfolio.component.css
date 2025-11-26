@@ -1,0 +1,67 @@
+.container-lines {
+  position: relative;
+}
+.container-lines::after {
+  content: '';
+  width: 80px;
+  height: 4px;
+  background-color: #2c3e50;
+  left: 50%;
+  top: 40%;
+  position: absolute;
+  transform: translateX(-105px);
+}
+.container-lines::before {
+  content: '';
+  width: 80px;
+  height: 4px;
+  background-color: #2c3e50;
+  left: 50%;
+  top: 40%;
+  position: absolute;
+  transform: translateX(25px);
+}
+i {
+  color: #2c3e50;
+}
+h3 {
+  color: #2c3e50;
+}
+
+/*  */
+.my-card .inner-card {
+  cursor: pointer;
+}
+.my-hover {
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  opacity: 0;
+  background-color: #1abc9c;
+  transition: 0.9s;
+}
+.inner-card:hover .my-hover {
+  opacity: 0.9;
+}
+
+.my-hover i {
+  font-size: 80px;
+  color: white;
+}
+
+.light-container {
+  /* position: fixed; */
+  /* width: 100%; */
+  /* height: 100%; */
+  background-color: rgba(13, 110, 253, 0.25);
+  /* top: 0; */
+  /* left: 0; */
+  /* margin: 0; */
+  z-index: 10000;
+}
+
+.light-container .box {
+  width: 600px;
+  height: 40%;
+}
